@@ -1,0 +1,25 @@
+Sales-Management-System/
+
+│── README.md
+│── LICENSE
+│── .gitignore
+│
+├── src/
+│   ├── Main.java
+│   ├── Cliente.java
+│   ├── Producto.java
+│   ├── Venta.java
+│   ├── DetalleVenta.java
+│   ├── Caja.java
+│   ├── Conexion.java
+│   └── Reportes.java
+│
+├── database/
+│   ├── ventas.sql
+│   └── consultas.sql
+│
+├── docs/
+│   ├── ManualUsuario.pdf
+│   └── DER.png
+│
+└── screenshots/
